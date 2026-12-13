@@ -1,7 +1,8 @@
-import '/flutter_flow/flutter_flow_ad_banner.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -88,141 +89,131 @@ class _LimitionsWidgetState extends State<LimitionsWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              if (FFAppState().Limition == 1.0)
-                Expanded(
-                  child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            if (FFAppState().Limition == 1.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.B737LimitationsGuide(
                     width: double.infinity,
                     height: double.infinity,
-                    child: custom_widgets.B737LimitationsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
                   ),
                 ),
-              if (FFAppState().Limition == 2.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.B737AirspeedsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 3.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.ApuLimitationsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 4.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.ElectricalLimitationsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 5.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.EvacuationSystemsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 6.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.FlightControlsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 7.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.FlightInstrumentsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 8.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.IcingConditionsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 9.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.MiscellaneousLimitationsGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 10.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.NavigationPerformanceGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().Limition == 11.0)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.WeightsAndThrustGuide(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              FlutterFlowAdBanner(
-                width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: false,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/1962313303',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/3249530151',
               ),
-            ],
-          ),
+            if (FFAppState().Limition == 2.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.B737AirspeedsGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 3.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.ApuLimitationsGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 4.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.ElectricalLimitationsGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 5.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.EvacuationSystemsGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 6.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.FlightControlsGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 7.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.FlightInstrumentsGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 8.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.IcingConditionsGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 9.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.MiscellaneousLimitationsGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 10.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.NavigationPerformanceGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().Limition == 11.0)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.WeightsAndThrustGuide(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+          ],
         ),
       ),
     );

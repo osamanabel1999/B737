@@ -1,10 +1,12 @@
-import '/flutter_flow/flutter_flow_ad_banner.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_pdf_viewer.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'layout_model.dart';
 export 'layout_model.dart';
 
@@ -85,28 +87,18 @@ class _LayoutWidgetState extends State<LayoutWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: FlutterFlowPdfViewer(
-                  assetPath: 'assets/pdfs/354692275-b737ng-Cockpit_2.pdf',
-                  width: double.infinity,
-                  height: double.infinity,
-                  horizontalScroll: false,
-                ),
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: FlutterFlowPdfViewer(
+                assetPath: 'assets/pdfs/354692275-b737ng-Cockpit_2.pdf',
+                width: double.infinity,
+                height: double.infinity,
+                horizontalScroll: false,
               ),
-              FlutterFlowAdBanner(
-                width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: false,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/1962313303',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/3249530151',
-              ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

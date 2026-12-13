@@ -2,7 +2,7 @@
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/custom_code/widgets/index.dart'; // Imports other custom widgets
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide RepeatMode;
 // Begin custom widget code
 // DO NOT REMOVE OR MODIFY THE CODE ABOVE!
 
@@ -161,7 +161,7 @@ class _B737RejectedTakeoffEFBState extends State<B737RejectedTakeoffEFB> {
               children: [
                 Row(
                   children: [
-                    Icon(FontAwesomeIcons.circleExclamation,
+                    FaIcon(FontAwesomeIcons.circleExclamation,
                         color: efb_textWhite, size: 20),
                     const SizedBox(width: 8),
                     Text(
@@ -522,7 +522,7 @@ class _B737RejectedTakeoffEFBState extends State<B737RejectedTakeoffEFB> {
           Row(
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
-              Icon(FontAwesomeIcons.shieldHalved,
+              FaIcon(FontAwesomeIcons.shieldHalved,
                   color: boeingCyanAccent, size: 16),
               const SizedBox(width: 6),
               Text(

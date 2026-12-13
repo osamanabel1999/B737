@@ -1,11 +1,13 @@
-import '/flutter_flow/flutter_flow_ad_banner.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'limitionmenu_model.dart';
 export 'limitionmenu_model.dart';
 
@@ -86,96 +88,97 @@ class _LimitionmenuWidgetState extends State<LimitionmenuWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                height: double.infinity,
+                child: custom_widgets.LimitationsMenuWidget(
                   width: double.infinity,
                   height: double.infinity,
-                  child: custom_widgets.LimitationsMenuWidget(
-                    width: double.infinity,
-                    height: double.infinity,
-                    onB737LimitationsTap: () async {
-                      FFAppState().Limition = 1.0;
-                      safeSetState(() {});
+                  onB737LimitationsTap: () async {
+                    FFAppState().Limition = 1.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onB737AirspeedsTap: () async {
-                      FFAppState().Limition = 2.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onB737AirspeedsTap: () async {
+                    FFAppState().Limition = 2.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onApuLimitationsTap: () async {
-                      FFAppState().Limition = 3.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onApuLimitationsTap: () async {
+                    FFAppState().Limition = 3.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onElectricalLimitationsTap: () async {
-                      FFAppState().Limition = 4.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onElectricalLimitationsTap: () async {
+                    FFAppState().Limition = 4.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onEvacuationSystemsTap: () async {
-                      FFAppState().Limition = 5.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onEvacuationSystemsTap: () async {
+                    FFAppState().Limition = 5.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onFlightControlsTap: () async {
-                      FFAppState().Limition = 6.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onFlightControlsTap: () async {
+                    FFAppState().Limition = 6.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onFlightInstrumentsTap: () async {
-                      FFAppState().Limition = 7.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onFlightInstrumentsTap: () async {
+                    FFAppState().Limition = 7.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onIcingConditionsTap: () async {
-                      FFAppState().Limition = 8.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onIcingConditionsTap: () async {
+                    FFAppState().Limition = 8.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onMiscellaneousLimitationsTap: () async {
-                      FFAppState().Limition = 9.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onMiscellaneousLimitationsTap: () async {
+                    FFAppState().Limition = 9.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onNavigationPerformanceTap: () async {
-                      FFAppState().Limition = 10.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onNavigationPerformanceTap: () async {
+                    FFAppState().Limition = 10.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                    onWeightsAndThrustTap: () async {
-                      FFAppState().Limition = 11.0;
-                      safeSetState(() {});
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onWeightsAndThrustTap: () async {
+                    FFAppState().Limition = 11.0;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitionsWidget.routeName);
-                    },
-                  ),
+                    context.pushNamed(LimitionsWidget.routeName);
+                  },
+                  onPrivacyPolicyTap: () async {
+                    await launchURL(
+                        'https://doc-hosting.flycricket.io/b737-privacy-policy/38616bb4-855d-4b10-9db5-e657419417a4/privacy');
+                  },
+                  onTermsOfUseTap: () async {
+                    await launchURL(
+                        'https://doc-hosting.flycricket.io/b737-instructor-terms-of-use/e5f1c5fb-506d-4134-b235-b8d8e6c41026/terms');
+                  },
+                  onContactUsTap: () async {
+                    await launchURL('https://discord.com/invite/3jJkuQeKaz');
+                  },
                 ),
               ),
-              FlutterFlowAdBanner(
-                width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: false,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/1962313303',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/3249530151',
-              ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

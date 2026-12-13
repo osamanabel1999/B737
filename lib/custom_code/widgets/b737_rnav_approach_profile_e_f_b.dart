@@ -2,7 +2,7 @@
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/custom_code/widgets/index.dart'; // Imports other custom widgets
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide RepeatMode;
 // Begin custom widget code
 // DO NOT REMOVE OR MODIFY THE CODE ABOVE!
 
@@ -85,7 +85,7 @@ class _B737RnavApproachProfileEFBState
           children: [
             Row(
               children: [
-                Icon(FontAwesomeIcons.planeCircleCheck,
+                FaIcon(FontAwesomeIcons.planeCircleCheck,
                     color: textWhite, size: 24),
                 const SizedBox(width: 8),
                 Text(
@@ -542,7 +542,8 @@ class _B737RnavApproachProfileEFBState
           Row(
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
-              Icon(FontAwesomeIcons.shieldHalved, color: accentBlue, size: 16),
+              FaIcon(FontAwesomeIcons.shieldHalved,
+                  color: accentBlue, size: 16),
               const SizedBox(width: 6),
               Text(
                 "FLY SAFE",
